@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; }
+    .section { border: 1px solid #ccc; padding: 20px; margin-bottom: 20px; border-radius: 8px; }
+    .form-group { margin-bottom: 15px; }
+    label { display: block; font-weight: bold; margin-bottom: 5px; }
+    input[type="text"], input[type="password"], textarea { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+    textarea { min-height: 80px; font-family: inherit; }
+    button { background: #28a745; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #218838; }
+    #status { color: green; font-weight: bold; margin-bottom: 15px; display: none; }
+  </style>
+</head>
+<body>
+  <h1>JobFill Settings</h1>
+  <div id="status">Settings Saved Successfully!</div>
+
+  <div class="section">
+    <h3>AI Settings</h3>
+    <div class="form-group">
+      <label>Gemini API Key</label>
+      <input type="password" id="geminiApiKey" placeholder="AIza...">
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>👤 Identity</h3>
+    <div class="form-group"><label>First Name</label><input type="text" id="firstName"></div>
+    <div class="form-group"><label>Last Name</label><input type="text" id="lastName"></div>
+    <div class="form-group"><label>Full Name</label><input type="text" id="fullName"></div>
+    <div class="form-group"><label>Username / Display Name</label><input type="text" id="username"></div>
+  </div>
+
+  <div class="section">
+    <h3>📧 Contact</h3>
+    <div class="form-group"><label>Email</label><input type="text" id="email"></div>
+    <div class="form-group"><label>Alternate Email</label><input type="text" id="alternateEmail"></div>
+    <div class="form-group"><label>Phone Number</label><input type="text" id="phone"></div>
+  </div>
+
+  <div class="section">
+    <h3>🎓 Education</h3>
+    <div class="form-group"><label>College / University</label><input type="text" id="college"></div>
+    <div class="form-group"><label>Degree</label><input type="text" id="degree"></div>
+    <div class="form-group"><label>Branch / Major</label><input type="text" id="branch"></div>
+    <div class="form-group"><label>Current Year</label><input type="text" id="currentYear"></div>
+    <div class="form-group"><label>CGPA / Percentage</label><input type="text" id="cgpa"></div>
+    <div class="form-group"><label>Graduation Year</label><input type="text" id="graduationYear"></div>
+  </div>
+  
+  <div class="section">
+    <h3>💼 Career / Job</h3>
+    <div class="form-group"><label>Preferred Role</label><input type="text" id="preferredRole"></div>
+    <div class="form-group"><label>Skills</label><input type="text" id="skills"></div>
+    <div class="form-group"><label>Tools / Technologies</label><input type="text" id="tools"></div>
+    <div class="form-group"><label>Experience Summary</label><textarea id="experienceSummary"></textarea></div>
+    <div class="form-group"><label>Internship Details</label><textarea id="internshipDetails"></textarea></div>
+    <div class="form-group"><label>Projects Summary</label><textarea id="projectsSummary"></textarea></div>
+  </div>
+
+  <div class="section">
+    <h3>🌐 Links</h3>
+    <div class="form-group"><label>LinkedIn</label><input type="text" id="linkedin"></div>
+    <div class="form-group"><label>GitHub</label><input type="text" id="github"></div>
+    <div class="form-group"><label>Portfolio Website</label><input type="text" id="portfolio"></div>
+    <div class="form-group"><label>Coding Profiles (LeetCode, etc.)</label><input type="text" id="codingProfiles"></div>
+  </div>
+
+  <div class="section">
+    <h3>✍️ Reusable Answers</h3>
+    <div class="form-group"><label>About Me</label><textarea id="aboutMe"></textarea></div>
+    <div class="form-group"><label>Why should we hire you</label><textarea id="whyHireYou"></textarea></div>
+    <div class="form-group"><label>Strengths</label><textarea id="strengths"></textarea></div>
+    <div class="form-group"><label>Career Goals</label><textarea id="careerGoals"></textarea></div>
+    <div class="form-group"><label>Project Description</label><textarea id="projectDescription"></textarea></div>
+  </div>
+
+  <div class="section">
+    <h3>🌍 Location</h3>
+    <div class="form-group"><label>City</label><input type="text" id="city"></div>
+    <div class="form-group"><label>State</label><input type="text" id="state"></div>
+    <div class="form-group"><label>Country</label><input type="text" id="country"></div>
+  </div>
+
+  <div class="section">
+    <h3>🧾 Academic / Forms</h3>
+    <div class="form-group"><label>Student ID / Enrollment No.</label><input type="text" id="studentId"></div>
+    <div class="form-group"><label>Department</label><input type="text" id="department"></div>
+    <div class="form-group"><label>Course Name</label><input type="text" id="courseName"></div>
+  </div>
+
+  <div class="section">
+    <h3>⚙️ Account Creation Helpers</h3>
+    <div class="form-group"><label>Default Username Pattern</label><input type="text" id="defaultUsernamePattern"></div>
+    <div class="form-group"><label>Email Alias Pattern</label><input type="text" id="emailAliasPattern"></div>
+  </div>
+
+  <button id="saveBtn">Save Profile & Settings</button>
+  <script src="options.js"></script>
+</body>
+</html>
